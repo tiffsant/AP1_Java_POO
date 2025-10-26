@@ -1,0 +1,16 @@
+# Arquivos compilados do Java
+*.class
+
+# Logs
+*.log
+
+# Pastas de IDE
+.vscode/
+.idea/
+
+# Arquivos do sistema
+.DS_Store
+.Thumbs.db
+
+# Configurações temporárias
+*.tmp
